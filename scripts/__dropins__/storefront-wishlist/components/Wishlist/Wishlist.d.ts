@@ -16,10 +16,10 @@
  *******************************************************************/
 import { FunctionComponent, VNode } from 'preact';
 import { HTMLAttributes } from 'preact/compat';
-import { SlotProps } from '@dropins/tools/lib';
+import { SlotProps } from '../../../node_modules/@dropins/tools/src/lib';
 import { PageInfo, Product, Wishlist as WishlistModel, Item } from '../../data/models';
 import { ProductItemActionsContext } from '../ProductItem';
-import { ImageProps } from '@dropins/tools/components';
+import { ImageProps } from '../../../node_modules/@dropins/tools/src/components';
 export interface WishlistProps extends HTMLAttributes<HTMLDivElement> {
     className?: string;
     wishlistData: WishlistModel;

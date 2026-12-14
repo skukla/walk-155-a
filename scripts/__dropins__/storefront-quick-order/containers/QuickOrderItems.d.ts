@@ -1,1 +1,3 @@
-export * from './QuickOrderItems/index';
+export * from './QuickOrderItems/index'
+import _default from './QuickOrderItems/index'
+export default _default

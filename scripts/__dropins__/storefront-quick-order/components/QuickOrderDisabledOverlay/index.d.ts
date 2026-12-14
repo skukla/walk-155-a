@@ -14,5 +14,6 @@
  * is strictly forbidden unless prior written permission is obtained
  * from Adobe.
  *******************************************************************/
-export * from './QuickOrderDisabledOverlay.js';
-export { QuickOrderDisabledOverlay as default } from './QuickOrderDisabledOverlay.js';
+export * from './QuickOrderDisabledOverlay';
+export { QuickOrderDisabledOverlay as default } from './QuickOrderDisabledOverlay';
+//# sourceMappingURL=index.d.ts.map

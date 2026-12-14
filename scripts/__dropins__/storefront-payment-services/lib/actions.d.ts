@@ -1,5 +1,5 @@
 import { PaymentServicesSDK } from '@adobe-commerce/payment-services-sdk';
-import { CreditCardFormHandle } from './creditCard';
+import { CreditCardFormHandle } from './creditCardForm';
 
 /**
  * Finalize Payment Services drop-in initialization with "ready" status.

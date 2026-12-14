@@ -22,10 +22,7 @@ export declare function useCompanyUserForm(opts: {
     onError?: (error: string) => void;
     onSuccess?: (message: string) => void;
 }): {
-    values: Partial<CompanyUserModel> & {
-        roleId: string;
-        status: UserStatus;
-    };
+    values: any;
     errors: Record<string, string>;
     touched: Record<string, boolean>;
     loading: boolean;

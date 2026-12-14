@@ -14,5 +14,6 @@
  * is strictly forbidden unless prior written permission is obtained
  * from Adobe.
  *******************************************************************/
-export * from './order-item.config.js';
-export * from './search-filter.config.js';
+export * from './order-item.config';
+export * from './search-filter.config';
+//# sourceMappingURL=index.d.ts.map

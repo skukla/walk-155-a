@@ -1,3 +1,4 @@
-export * from './initialize/index.js';
-export * from './fetch-graphql/index.js';
-export * from './getStoreConfig/index.js';
+export * from './initialize';
+export * from './fetch-graphql';
+export * from './getStoreConfig';
+//# sourceMappingURL=index.d.ts.map

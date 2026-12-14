@@ -14,7 +14,6 @@
  * is strictly forbidden unless prior written permission is obtained
  * from Adobe.
  *******************************************************************/
-import { CompanyPermissionFlags } from '../types/companyPermission.types';
 /**
  * Hook for managing user permissions
  *
@@ -38,7 +37,7 @@ import { CompanyPermissionFlags } from '../types/companyPermission.types';
  * ```
  */
 export declare const usePermissions: () => {
-    permissions: CompanyPermissionFlags | null;
+    permissions: any;
     loading: boolean;
     error: Error | null;
     refreshPermissions: () => Promise<void>;

@@ -6,5 +6,4 @@
  * file in accordance with the terms of the Adobe license agreement
  * accompanying it.
  *******************************************************************/
-import { Render } from '@dropins/tools/lib';
-export declare const render: Render;
+export declare const render: any;

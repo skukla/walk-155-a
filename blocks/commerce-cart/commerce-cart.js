@@ -169,7 +169,7 @@ export default async function decorate(block) {
         heading: placeholders?.Global?.ProductLoadError,
         type: 'error',
         variant: 'primary',
-        icon: h(Icon, { source: 'WarningWithCircle' }),
+        icon: h(Icon, { source: 'AlertWithCircle' }),
         'aria-live': 'assertive',
         role: 'alert',
         onDismiss: () => {

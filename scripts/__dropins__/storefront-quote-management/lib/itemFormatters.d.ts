@@ -6,8 +6,8 @@
  * file in accordance with the terms of the Adobe license agreement
  * accompanying it.
  *******************************************************************/
-import { ImageProps } from '@dropins/tools/components';
-import { SlotProps } from '@dropins/tools/lib';
+import { ImageProps } from '../../node_modules/@dropins/tools/src/components';
+import { SlotProps } from '../../node_modules/@dropins/tools/src/lib';
 import { CartItemModel as NegotiableQuoteItemModel, StoreConfigModel } from '../data/models';
 import { SwitchableAttributes } from '../containers/QuoteSummaryList/QuoteSummaryList';
 export interface ItemFormatterOptions {
@@ -44,9 +44,7 @@ export declare const getProductAttributes: (item: NegotiableQuoteItemModel, opti
 /**
  * Get configurations for an item (bundle, configurable, customizable options)
  */
-export declare const getConfigurations: (item: NegotiableQuoteItemModel, options: ItemFormatterOptions) => {
-    [x: string]: any;
-} | undefined;
+export declare const getConfigurations: (item: NegotiableQuoteItemModel, options: ItemFormatterOptions) => any;
 /**
  * Get total excluding tax component for an item
  */

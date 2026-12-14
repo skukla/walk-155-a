@@ -14,7 +14,6 @@
  * is strictly forbidden unless prior written permission is obtained
  * from Adobe.
  *******************************************************************/
-import { Country } from '../data/models/country';
 import { CompanyFormData } from '../data/models/company';
 interface UseCountryAndRegionFieldsOptions {
     defaultCountry?: string;
@@ -22,18 +21,13 @@ interface UseCountryAndRegionFieldsOptions {
 }
 export declare const useCountryAndRegionFields: (options?: UseCountryAndRegionFieldsOptions) => {
     countryOptions: Country[];
-    regionOptions: {
-        text: string;
-        value: string;
-        id: number;
-        code: string;
-    }[];
+    regionOptions: any[];
     isRequiredRegion: boolean;
     isRequiredPostCode: boolean;
     disableField: boolean;
     loadingCountries: boolean;
     hasRegions: boolean;
     handleInputChange: (field: keyof CompanyFormData, value: string | string[]) => void;
-    inputChange: Partial<CompanyFormData>;
+    inputChange: CompanyFormData;
 };
 export {};

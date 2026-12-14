@@ -6,7 +6,6 @@
  * file in accordance with the terms of the Adobe license agreement
  * accompanying it.
  *******************************************************************/
-import { PriceProps } from '@dropins/tools/components';
 import { CartItemModel as NegotiableQuoteItemModel, StoreConfigModel } from '../data/models';
 export interface PriceCalculatorOptions {
     dictionary: Record<string, string>;
@@ -16,8 +15,8 @@ export interface PriceCalculatorOptions {
  * Get price props for an item
  */
 export declare const getPriceProps: (item: NegotiableQuoteItemModel, options: PriceCalculatorOptions) => {
-    amount: number;
-    currency: string;
+    amount: any;
+    currency: any;
     style: {
         font: string;
     };
@@ -27,8 +26,8 @@ export declare const getPriceProps: (item: NegotiableQuoteItemModel, options: Pr
  * Get savings amount props for an item
  */
 export declare const getSavingsAmount: (item: NegotiableQuoteItemModel) => {
-    amount: number | undefined;
-    currency: string | undefined;
+    amount: any;
+    currency: any;
     style: {
         font: string;
     };
@@ -38,10 +37,6 @@ export declare const getSavingsAmount: (item: NegotiableQuoteItemModel) => {
  * Calculate total price props and discount props for an item
  */
 export declare const getTotalPriceProps: (item: NegotiableQuoteItemModel, options: PriceCalculatorOptions) => {
-    totalProps: PriceProps & {
-        'data-testid'?: string;
-    };
-    discountProps: (PriceProps & {
-        'data-testid'?: string;
-    }) | null;
+    totalProps: any;
+    discountProps: any;
 };

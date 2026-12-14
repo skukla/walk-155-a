@@ -128,9 +128,7 @@ export default async function decorate(block) {
   });
 
   // Configuration
-  const {
-    currentsku, currentprice, recid, referencekey: label,
-  } = readBlockConfig(block);
+  const { currentsku, currentprice, recid } = readBlockConfig(block);
 
   // Layout
   const fragment = document.createRange().createContextualFragment(`
@@ -214,15 +212,14 @@ export default async function decorate(block) {
         userViewHistory: getProductViewHistory(),
         userPurchaseHistory: getPurchaseHistory(),
       };
-
       if (recommendationList) {
-        recommendationList.remove();
+        recommendationList.setProps((prev) => ({ ...prev, ...requestContext }));
+        return;
       }
 
       [recommendationList] = await Promise.all([
         provider.render(ProductList, {
           routeProduct: createProductLink,
-          label,
           recId: recid,
           ...requestContext,
           slots: {

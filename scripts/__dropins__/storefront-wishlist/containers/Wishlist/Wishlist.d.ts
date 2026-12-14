@@ -15,10 +15,10 @@
  * from Adobe.
  *******************************************************************/
 import { HTMLAttributes } from 'preact/compat';
-import { Container, SlotProps } from '@dropins/tools/lib';
+import { Container, SlotProps } from '../../../node_modules/@dropins/tools/src/lib';
 import { ProductItemActionsContext } from '../../components/ProductItem';
 import { Item, Product } from '../../data/models';
-import { ImageProps } from '@dropins/tools/components';
+import { ImageProps } from '../../../node_modules/@dropins/tools/src/components';
 export interface WishlistProps extends HTMLAttributes<HTMLDivElement> {
     routeEmptyWishlistCTA?: () => string;
     routeToWishlist?: string;
